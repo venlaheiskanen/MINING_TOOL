@@ -1,0 +1,43 @@
+<featureType>
+  <id>FeatureTypeInfoImpl-30135efd:1a20c9a22d0:-8000</id>
+  <name>material_stock_import</name>
+  <nativeName>material_stock_import</nativeName>
+  <namespace>
+    <id>NamespaceInfoImpl-4169d3e5:1a1ca50d3b5:-7ff5</id>
+  </namespace>
+  <title>material_stock_import</title>
+  <keywords>
+    <string>features</string>
+    <string>material_stock_import</string>
+  </keywords>
+  <srs>EPSG:3067</srs>
+  <nativeBoundingBox>
+    <minx>635259.9375</minx>
+    <maxx>648094.0</maxx>
+    <miny>6938730.5</miny>
+    <maxy>6948601.0</maxy>
+  </nativeBoundingBox>
+  <latLonBoundingBox>
+    <minx>29.630892078099702</minx>
+    <maxx>29.88874972806866</maxx>
+    <miny>62.54975965927757</miny>
+    <maxy>62.643176240775134</maxy>
+    <crs>EPSG:4326</crs>
+  </latLonBoundingBox>
+  <projectionPolicy>FORCE_DECLARED</projectionPolicy>
+  <enabled>true</enabled>
+  <store class="dataStore">
+    <id>DataStoreInfoImpl-4169d3e5:1a1ca50d3b5:-7ff4</id>
+  </store>
+  <serviceConfiguration>false</serviceConfiguration>
+  <simpleConversionEnabled>false</simpleConversionEnabled>
+  <internationalTitle/>
+  <internationalAbstract/>
+  <maxFeatures>0</maxFeatures>
+  <numDecimals>0</numDecimals>
+  <padWithZeros>false</padWithZeros>
+  <forcedDecimal>false</forcedDecimal>
+  <overridingServiceSRS>false</overridingServiceSRS>
+  <skipNumberMatched>false</skipNumberMatched>
+  <circularArcPresent>false</circularArcPresent>
+</featureType>

@@ -1,0 +1,68 @@
+<featureType>
+  <id>FeatureTypeInfoImpl-4169d3e5:1a1ca50d3b5:-7ff3</id>
+  <name>buildings_demo</name>
+  <nativeName>buildings_demo</nativeName>
+  <namespace>
+    <id>NamespaceInfoImpl-4169d3e5:1a1ca50d3b5:-7ff5</id>
+  </namespace>
+  <title>EU-MAT Buildings - Joensuu</title>
+  <keywords>
+    <string>features</string>
+    <string>buildings_demo</string>
+  </keywords>
+  <nativeCRS class="projected">PROJCS[&quot;EUREF-FIN / TM35FIN(E,N)&quot;, 
+  GEOGCS[&quot;EUREF-FIN&quot;, 
+    DATUM[&quot;EUREF-FIN&quot;, 
+      SPHEROID[&quot;GRS 1980&quot;, 6378137.0, 298.257222101, AUTHORITY[&quot;EPSG&quot;,&quot;7019&quot;]], 
+      TOWGS84[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 
+      AUTHORITY[&quot;EPSG&quot;,&quot;1391&quot;]], 
+    PRIMEM[&quot;Greenwich&quot;, 0.0, AUTHORITY[&quot;EPSG&quot;,&quot;8901&quot;]], 
+    UNIT[&quot;degree&quot;, 0.017453292519943295], 
+    AXIS[&quot;Geodetic longitude&quot;, EAST], 
+    AXIS[&quot;Geodetic latitude&quot;, NORTH], 
+    AUTHORITY[&quot;EPSG&quot;,&quot;10690&quot;]], 
+  PROJECTION[&quot;Transverse_Mercator&quot;, AUTHORITY[&quot;EPSG&quot;,&quot;9807&quot;]], 
+  PARAMETER[&quot;central_meridian&quot;, 27.0], 
+  PARAMETER[&quot;latitude_of_origin&quot;, 0.0], 
+  PARAMETER[&quot;scale_factor&quot;, 0.9996], 
+  PARAMETER[&quot;false_easting&quot;, 500000.0], 
+  PARAMETER[&quot;false_northing&quot;, 0.0], 
+  UNIT[&quot;m&quot;, 1.0], 
+  AXIS[&quot;Easting&quot;, EAST], 
+  AXIS[&quot;Northing&quot;, NORTH], 
+  AUTHORITY[&quot;EPSG&quot;,&quot;3067&quot;]]</nativeCRS>
+  <srs>EPSG:3067</srs>
+  <nativeBoundingBox>
+    <minx>635259.9375</minx>
+    <maxx>648094.0</maxx>
+    <miny>6938730.5</miny>
+    <maxy>6948601.0</maxy>
+    <crs class="projected">EPSG:3067</crs>
+  </nativeBoundingBox>
+  <latLonBoundingBox>
+    <minx>29.630892078099702</minx>
+    <maxx>29.88874972806866</maxx>
+    <miny>62.54975965927757</miny>
+    <maxy>62.643176240775134</maxy>
+    <crs>EPSG:4326</crs>
+  </latLonBoundingBox>
+  <projectionPolicy>FORCE_DECLARED</projectionPolicy>
+  <enabled>true</enabled>
+  <metadata>
+    <entry key="cachingEnabled">false</entry>
+  </metadata>
+  <store class="dataStore">
+    <id>DataStoreInfoImpl-4169d3e5:1a1ca50d3b5:-7ff4</id>
+  </store>
+  <serviceConfiguration>false</serviceConfiguration>
+  <simpleConversionEnabled>false</simpleConversionEnabled>
+  <internationalTitle/>
+  <internationalAbstract/>
+  <maxFeatures>0</maxFeatures>
+  <numDecimals>0</numDecimals>
+  <padWithZeros>false</padWithZeros>
+  <forcedDecimal>false</forcedDecimal>
+  <overridingServiceSRS>false</overridingServiceSRS>
+  <skipNumberMatched>false</skipNumberMatched>
+  <circularArcPresent>false</circularArcPresent>
+</featureType>

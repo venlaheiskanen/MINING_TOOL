@@ -1,0 +1,17 @@
+<layer>
+  <name>material_stock_import</name>
+  <id>LayerInfoImpl-30135efd:1a20c9a22d0:-7fff</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-4169d3e5:1a1ca50d3b5:-7ffc</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-30135efd:1a20c9a22d0:-8000</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-11-24 08:09:17.797 UTC</dateCreated>
+  <dateModified>2026-11-24 08:14:41.962 UTC</dateModified>
+</layer>

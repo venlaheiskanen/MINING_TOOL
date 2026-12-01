@@ -1,0 +1,17 @@
+<layer>
+  <name>buildings_demo</name>
+  <id>LayerInfoImpl-4169d3e5:1a1ca50d3b5:-7ff2</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-4169d3e5:1a1ca50d3b5:-8000</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-4169d3e5:1a1ca50d3b5:-7ff3</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-11-11 11:49:54.54 UTC</dateCreated>
+  <dateModified>2026-11-12 13:26:53.789 UTC</dateModified>
+</layer>
