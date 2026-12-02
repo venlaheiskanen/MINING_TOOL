@@ -204,6 +204,30 @@ An internet connection is required to load MapLibre GL JS from the external CDN 
 
 Refer to `docker/README.md` for backend environment setup.
 
+### 8.1 Frontend setup
+
+Create a local `config.js` file in the repository root with the following content:
+
+```javascript
+const MAPTILER_API_KEY = 'YOUR_MAPTILER_API_KEY';
+```
+
+Replace the placeholder with your own MapTiler API key.
+
+The `config.js` file is excluded from Git and must not be committed.
+
+With Python installed, start a local HTTP server from the repository root:
+
+```powershell
+python -m http.server 5500 --bind 127.0.0.1
+```
+
+Open the application in a web browser:
+
+`http://127.0.0.1:5500`
+
+Ensure that the PostGIS and GeoServer services are running and that the required spatial datasets have been imported and published before opening the application.
+
 ## 9. Security and configuration management
 
 The original environment is intended for local development.
