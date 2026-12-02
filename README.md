@@ -38,6 +38,22 @@ The R-based analytical workflow is maintained separately in the [MINING_METHOD](
 
 The application currently runs in a local development environment using Docker-based PostGIS and GeoServer services.
 
+## Technical Documentation
+
+This branch preserves the original PostGIS–GeoServer-based implementation of MINING_TOOL.
+
+Detailed documentation and environment reconstruction instructions are available:
+
+- [System architecture](documentation/ARCHITECTURE.md)
+- [Docker environment setup](documentation/docker/README.md)
+- [PostGIS database setup](documentation/postgis/README.md)
+- [PostGIS data model](documentation/postgis/DATA_MODEL.md)
+- [GeoServer configuration](documentation/geoserver/README.md)
+
+The original database schema and selected GeoServer configuration files are included in the documentation directory.
+
+The complete reconstruction of the environment using fresh Docker volumes has not yet been verified.
+
 ## Data and Limitations
 
 Building information is derived from Finland's open RYHTI building stock data.
