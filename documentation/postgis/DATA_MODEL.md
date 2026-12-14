@@ -52,10 +52,12 @@ The table contains a subset of the original building attributes and six addition
 |---|---|---|
 | building_decade | double precision | Building construction decade |
 | building_year | double precision | Building construction year |
-| MI_wood_kg | double precision | Material intensity coefficient for wood |
-| MI_concrete_kg | double precision | Material intensity coefficient for concrete |
+| MI_wood_kg | double precision | Estimated wood stock in kilograms |
+| MI_concrete_kg | double precision | Estimated concrete stock in kilograms |
 | material_wood_t | double precision | Estimated wood stock in tonnes |
 | material_concrete_t | double precision | Estimated concrete stock in tonnes |
+
+Despite their names, `MI_wood_kg` and `MI_concrete_kg` represent estimated building-level material quantities rather than material intensity coefficients. They are calculated by multiplying gross floor area (m²) by the corresponding material intensity coefficient (kg/m²).
 
 The calculation methods, material intensity coefficient units and underlying assumptions are documented separately in the MINING_METHOD repository.
 
