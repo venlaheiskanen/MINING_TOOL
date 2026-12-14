@@ -16,30 +16,16 @@ map.on('load', () => {
 
     console.log('MapLibre map loaded successfully');
 
-    // 1. Define the GeoServer WMTS vector tile URL
-    const mvtUrl =
-        window.APP_CONFIG.geoserverWmtsUrl +
-        '?SERVICE=WMTS' +
-        '&VERSION=1.0.0' +
-        '&REQUEST=GetTile' +
-        '&LAYER=' + window.APP_CONFIG.buildingsLayerName +
-        '&STYLE=' +
-        '&TILEMATRIXSET=EPSG:900913' +
-        '&TILEMATRIX=EPSG:900913:{z}' +
-        '&TILECOL={x}' +
-        '&TILEROW={y}' +
-        '&FORMAT=application/vnd.mapbox-vector-tile';
-
-    // 2. Add the vector tile source
-    map.addSource('buildings-mvt', {
-        type: 'vector',
-        tiles: [mvtUrl],
-        minzoom: 0,
-        maxzoom: 14
+    
+    // 1. Add the local GeoJSON source
+    map.addSource('buildings-geojson', {
+        type: 'geojson',
+        data: window.APP_CONFIG.buildingsGeoJsonUrl
     });
 
-    // 3. Visualise building points
-    const BUILDING_LAYER = 'buildings-mvt-points';
+
+    // 2. Visualise building points
+    const BUILDING_LAYER = 'buildings-geojson-points';
 
     const MIN_CIRCLE_RADIUS = 1.5;
     const MAX_CIRCLE_RADIUS = 10;
@@ -74,8 +60,7 @@ map.on('load', () => {
     map.addLayer({
         id: BUILDING_LAYER,
         type: 'circle',
-        source: 'buildings-mvt',
-        'source-layer':  window.APP_CONFIG.buildingsSourceLayer,
+        source: 'buildings-geojson',
         paint: {
         'circle-radius': createCircleRadiusExpression('material_concrete_t'),
             'circle-color': '#4A90E2',
@@ -195,7 +180,7 @@ map.on('load', () => {
 
     updateMaterialView(); // Initial update
 
-    console.log('Building MVT layer added');
+    console.log('Building GeoJSON layer added');
 
     // 4. Change cursor when hovering over buildings
     map.on('mouseenter', BUILDING_LAYER, () => {
