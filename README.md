@@ -57,7 +57,8 @@ MINING_TOOL/
 ├── style.css
 ├── script.js
 ├── app-config.js
-├── config.js                       # Local configuration
+├── config.example.js               # API key configuration template
+├── config.js                       # Local configuration (not tracked)
 ├── data/                           # Local spatial datasets
 │   └── buildings_material_stock_joensuu.geojson
 ├── .gitignore
@@ -70,8 +71,9 @@ MINING_TOOL/
 | `index.html` | Application structure and library loading |
 | `style.css` | Map and user interface styling |
 | `script.js` | Map initialization, visualization and interaction logic |
-| `app-config.js` | Spatial data source configuration |
+| `config.example.js` | Template for local MapTiler API key configuration |
 | `config.js` | Local MapTiler API key configuration |
+| `app-config.js` | Spatial data source configuration |
 | `data/` | Spatial datasets used by the application |
 
 The `config.js` file and `data/` directory are excluded from Git and must be created or obtained separately.
@@ -121,17 +123,13 @@ window.APP_CONFIG = {
 
 ### 3. Configure MapTiler
 
-Obtain a MapTiler API key and create a file named `config.js` in the repository root.
+Obtain a MapTiler API key from https://www.maptiler.com/.
 
-Add the following content:
+Copy config.example.js to a new file named config.js in the repository root.
 
-```javascript
-const MAPTILER_API_KEY = 'YOUR_MAPTILER_API_KEY';
-```
+Replace the YOUR_API_KEY placeholder with your own MapTiler API key.
 
-Replace the placeholder with your own API key.
-
-The `config.js` file is excluded from Git and must not be committed.
+The config.example.js file is included in the repository and the project handover package. The actual config.js file is excluded from Git and must not be committed or included in the shared handover package.
 
 Browser-based API keys are visible to users at runtime. Appropriate API key restrictions should be configured when deploying the application.
 
